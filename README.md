@@ -1,4 +1,4 @@
-# Git Command Reference
+# Git 
 
 A practical guide to Git commands for everyday development, branch management, remote collaboration, and project setup.
 
